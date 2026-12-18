@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,16868,e=>{"use strict";var t=e.i(43476),i=e.i(71645);let s=!1;e.s(["default",0,function({children:e}){let[u]=(0,i.useState)(s);return(0,i.useEffect)(()=>{s=!0},[]),(0,t.jsx)("div",{className:u?"route-enter":void 0,children:e})}])}]);

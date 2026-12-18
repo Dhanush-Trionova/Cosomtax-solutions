@@ -1,0 +1,559 @@
+# Cosomtax Solution Private Limited — full text
+
+> Cosomtax Solution Private Limited is a Chennai firm offering GST registration and filing, income tax returns, company registration, statutory audit support, tax compliance advisory and custom software development.
+
+- Legal name: Cosomtax Solution Private Limited
+- Address: Plot No. 12, Lakshmi Nagar 1st Street, Guduvanchery, Chennai, Tamil Nadu 603202, India
+- Phone / WhatsApp: +91 78458 24560
+- Email: cosomtaxsolution@gmail.com
+- Website: https://cosomtaxsolution.com
+- Areas served: Chennai, Tamil Nadu, India
+
+Content is general information, not professional advice. Statutory due dates are subject to extensions notified by CBDT, CBIC and MCA.
+
+## About
+
+Cosomtax Solution Private Limited is a Chennai-based firm that brings audit, taxation and software development under one roof. We help businesses stay compliant with Indian tax and corporate law, and we build the software that helps them run better.
+
+Cosomtax began with a simple observation: growing businesses spend too much time chasing compliance deadlines and too little time growing. Owners juggle a tax consultant, an auditor and a software vendor who rarely talk to each other.
+
+We set out to be one dependable partner for all three. Our compliance team handles GST, income tax, company registration and audit support, while our technology division builds web applications, mobile apps and ERP tools. Because both teams sit together, the software we build understands invoices, credit, deductions and reporting, and our advisors understand the systems your data comes from.
+
+From our office in Guduvanchery, Chennai, we work with startups, professionals and established businesses across Tamil Nadu and beyond, mostly through a paperless process.
+
+---
+
+## GST Registration & Return Filing
+
+URL: https://cosomtaxsolution.com/services/gst-registration-filing/
+
+Last updated: 2026-10-02
+
+GST registration and filing means obtaining a GSTIN under the Central Goods and Services Tax Act, 2017 and then filing the periodic returns the law requires, such as GSTR-1 and GSTR-3B, on the GST portal. It is needed by businesses whose aggregate turnover crosses the registration threshold, and by those that must register regardless of turnover, such as inter-State suppliers of goods and many e-commerce sellers. Cosomtax Solution handles the full cycle, from the registration application to monthly or quarterly filing and reconciliation.
+
+### What is included in our GST service?
+
+- New GST registration: Preparing and filing the registration application (Form GST REG-01), tracking the ARN and replying to any clarification notice from the officer.
+- Monthly or quarterly returns: Filing GSTR-1 and GSTR-3B, or IFF and quarterly returns under the QRMP scheme, with tax computed from your sales and purchase data.
+- Composition scheme filings: CMP-08 statements and the annual GSTR-4 return for businesses that have opted for the composition scheme.
+- Input tax credit reconciliation: Matching your purchase register with GSTR-2B so that credit is claimed only where the conditions of the law are met.
+- Annual return support: Preparation of GSTR-9 and, where applicable, the GSTR-9C reconciliation statement.
+- Amendments and cancellation: Changes to registration details (REG-14), cancellation (REG-16) and revocation applications.
+- E-way bill and e-invoicing guidance: Help understanding when e-way bills and e-invoices apply to your business and setting up a workable routine.
+- LUT for exporters: Filing the Letter of Undertaking (RFD-11) so eligible exports can be made without payment of IGST.
+
+### Who needs GST registration?
+
+- Businesses whose aggregate turnover crosses the GST threshold (generally ₹40 lakh for suppliers of goods and ₹20 lakh for suppliers of services in most States; lower limits apply in some special category States).
+- Businesses that must register irrespective of turnover, such as inter-State suppliers of goods, casual taxable persons and persons required to pay tax under reverse charge.
+- E-commerce sellers and operators who fall under the compulsory registration provisions.
+- Startups and freelancers who want to register voluntarily to claim input tax credit or work with GST-registered clients.
+- Registered businesses that want a reliable team to file returns on time and keep credit reconciled.
+
+### What documents are required for GST registration?
+
+- PAN of the business (or of the proprietor for a proprietorship)
+- PAN, Aadhaar and a recent photograph of the proprietor, partners or directors
+- Proof of constitution: partnership deed, LLP agreement or Certificate of Incorporation, as applicable
+- Proof of principal place of business: electricity bill, property tax receipt or rent agreement, with the owner's consent letter where the premises are not owned
+- Bank account proof: a cancelled cheque or recent bank statement
+- Authorisation letter or board resolution for the authorised signatory
+- Digital Signature Certificate (DSC) for companies and LLPs
+
+The exact list depends on your business type. We confirm it with you before filing.
+
+### Key due dates
+
+- GSTR-1 (monthly filers): 11th of the following month
+- GSTR-3B (monthly filers): 20th of the following month
+- GSTR-3B (QRMP quarterly filers): 22nd or 24th of the month after the quarter, depending on the State
+- GSTR-9 annual return: 31 December following the end of the financial year
+
+Due dates are subject to extensions notified by CBIC and the GST Council.
+
+### How does our GST process work?
+
+1. Consult: We understand your business, turnover and supplies, and confirm whether registration is mandatory or advisable.
+2. Document: You share the documents through a secure channel and we verify them before anything is filed.
+3. Process: We file the application or return on the GST portal and handle any clarification sought by the department.
+4. Done: You receive the GSTIN or filing acknowledgement, plus reminders for the next due dates.
+
+### GST registration and filing: frequently asked questions
+
+### Who must register for GST in India?
+
+A business must register once its aggregate turnover crosses the threshold that applies to it, generally ₹40 lakh for suppliers of goods and ₹20 lakh for suppliers of services in most States. Some persons must register regardless of turnover, including inter-State suppliers of goods, casual taxable persons and those liable under reverse charge.
+
+### How long does GST registration take?
+
+When Aadhaar authentication is completed and the documents are in order, the GST rules provide for the application to be processed within a few working days. If the officer seeks clarification or orders a physical verification of the premises, it takes longer. We track the application and respond to any query on your behalf.
+
+### What is the difference between GSTR-1 and GSTR-3B?
+
+GSTR-1 is a statement of your outward supplies (sales) with invoice-level details. GSTR-3B is a summary return in which you declare your tax liability, claim input tax credit and pay the net tax. Most regular taxpayers file both.
+
+### What is the QRMP scheme?
+
+The Quarterly Return Monthly Payment (QRMP) scheme lets eligible taxpayers with aggregate turnover up to ₹5 crore file GSTR-1 and GSTR-3B quarterly while paying tax monthly. It reduces the number of returns but still requires monthly payment discipline.
+
+### What happens if a GST return is filed late?
+
+Late filing attracts a late fee under section 47 of the CGST Act and interest under section 50 on any tax paid late. Continued non-filing can also block e-way bill generation and lead to cancellation of registration, so we track every due date for you.
+
+### Can I claim input tax credit on all my purchases?
+
+No. Input tax credit is available only when the conditions in section 16 of the CGST Act are met, for example holding a valid tax invoice and the supplier reporting the invoice so that it appears in your GSTR-2B. Certain items are blocked under section 17(5). We reconcile your purchases with GSTR-2B before every claim.
+
+---
+
+## Income Tax Return (ITR) Filing
+
+URL: https://cosomtaxsolution.com/services/income-tax-return-filing/
+
+Last updated: 2026-10-02
+
+Income tax return (ITR) filing is the annual report of your income, deductions and taxes paid that you submit to the Income Tax Department through its e-filing portal. It is needed by individuals whose income exceeds the basic exemption limit or who meet other filing conditions, and by every firm, LLP and company. Cosomtax Solution prepares and files returns for salaried individuals, professionals, business owners and corporate entities, and helps plan taxes within the law.
+
+### What is included in our ITR filing service?
+
+- Choosing the right ITR form: Identifying the correct form (ITR-1 to ITR-7) for your income sources and type of taxpayer.
+- Income and tax computation: Computing income under each head, set-off of losses and the final tax payable or refund due.
+- Old vs new regime comparison: Comparing tax under both regimes, where you are allowed to choose, so you can opt for the one that suits you.
+- AIS, TIS and Form 26AS reconciliation: Checking that income and TDS reported by others match your records before the return is filed.
+- Capital gains and business income: Computation for shares, mutual funds and property, and for business or professional income, including presumptive taxation where eligible.
+- Advance tax estimates: Estimating advance tax instalments for the current year so you avoid interest.
+- Filing and e-verification: Uploading the return and completing e-verification within the time allowed, so the return is treated as valid.
+- Refunds and notices: Tracking refunds and helping you respond to intimations, defective return notices and other communications.
+
+### Who needs to file an income tax return?
+
+- Salaried individuals and pensioners, including those with income from house property, capital gains or foreign assets.
+- Doctors, consultants, freelancers and other professionals.
+- Proprietors and small businesses, including those eligible for presumptive taxation.
+- Partnership firms, LLPs and companies, which must file a return every year irrespective of profit or loss.
+- Anyone who wants to claim a refund of excess TDS or carry forward losses.
+
+### What documents do I need for ITR filing?
+
+- PAN and Aadhaar (linked)
+- Form 16 from your employer and Form 16A or TDS certificates from others
+- Bank statements and interest certificates for savings and deposits
+- Capital gains statements from brokers or mutual fund registrars, and property sale or purchase deeds
+- Proof of deductions you plan to claim under the old regime, such as investments, insurance, home loan interest certificates or rent receipts
+- Books of account or financial statements for business and professional income
+- Previous year's return and acknowledgement, if available
+
+We also download your AIS, TIS and Form 26AS (with your consent) to cross-check every figure.
+
+### Key due dates
+
+- Individuals and others not requiring audit: 31 July after the end of the financial year
+- Taxpayers whose accounts must be audited: 31 October after the end of the financial year
+- Taxpayers with transfer pricing reports: 30 November after the end of the financial year
+
+Due dates are subject to extensions notified by CBDT. Belated and revised returns can be filed only within the time limits set by the law.
+
+### How does our ITR filing process work?
+
+1. Consult: A short call to understand your income sources, past filings and any open issues.
+2. Document: You share documents securely; we reconcile them with AIS, TIS and Form 26AS.
+3. Process: We prepare the computation, take you through it and file only after your approval.
+4. Done: You receive the filed return, computation and acknowledgement, and we track the refund or intimation.
+
+### Income tax return filing: frequently asked questions
+
+### Who needs to file an income tax return in India?
+
+You must file a return if your total income before certain deductions exceeds the basic exemption limit, or if you meet other conditions set by the law, such as specified high-value transactions or foreign assets. Firms, LLPs and companies must file every year even if they have a loss or no income.
+
+### What is the due date for filing an ITR?
+
+For individuals and others who do not need an audit, the due date is generally 31 July after the end of the financial year. Taxpayers whose accounts must be audited generally have until 31 October. These dates are subject to extensions notified by CBDT.
+
+### Which ITR form should I use?
+
+It depends on your income and taxpayer type. Broadly, ITR-1 and ITR-2 are for individuals without business income, ITR-3 is for individuals with business or professional income, ITR-4 is for eligible presumptive income, ITR-5 is for firms and LLPs, ITR-6 is for companies and ITR-7 is for trusts and similar entities. We confirm the right form before filing.
+
+### Should I choose the old or the new tax regime?
+
+The new regime is the default and offers lower slab rates with fewer deductions. The old regime may suit people with large eligible deductions. Individuals without business income can generally choose each year, while those with business income have limited options to switch, so we compare both before you decide.
+
+### Why should I check my AIS and Form 26AS before filing?
+
+The Annual Information Statement and Form 26AS show the income and taxes that banks, employers and others have reported against your PAN. If your return does not match them, you may receive a notice or a lower refund, so we reconcile them before filing.
+
+### What happens if I miss the ITR due date?
+
+You can usually still file a belated return within the time allowed by law, but a late fee and interest may apply, and certain losses cannot be carried forward. Filing on time is the simplest way to avoid these costs.
+
+---
+
+## Company & Business Registration
+
+URL: https://cosomtaxsolution.com/services/company-registration/
+
+Last updated: 2026-10-02
+
+Company registration is the legal incorporation of a business with the Ministry of Corporate Affairs: a Private Limited Company under the Companies Act, 2013 through the SPICe+ form, or a Limited Liability Partnership under the LLP Act, 2008 through the FiLLiP form. It suits founders who want limited liability, a separate legal identity and a structure that can bring in partners or investors. Cosomtax Solution also helps set up partnership firms and proprietorships and handles the compliance that follows incorporation.
+
+### What is included in our company registration service?
+
+- Choosing the right structure: Comparing Private Limited Company, LLP, One Person Company, partnership and proprietorship for liability, compliance load and funding needs.
+- Digital signatures: Obtaining Digital Signature Certificates (DSC) for the proposed directors or designated partners.
+- Name reservation: Name search and reservation through SPICe+ Part A for companies or RUN-LLP for LLPs.
+- Charter documents: Drafting the Memorandum and Articles of Association, or the LLP agreement, to fit your business.
+- Incorporation filing: Filing SPICe+ Part B with the linked AGILE-PRO-S form, or FiLLiP for LLPs, including DIN allotment for new directors.
+- PAN, TAN and registrations: PAN and TAN are issued with incorporation; we also help with GST, EPFO, ESIC and bank account applications where needed.
+- Post-incorporation compliance: Filing the commencement of business declaration (INC-20A), appointing the first auditor, filing the LLP agreement (Form 3) and setting up statutory registers.
+- Partnership and proprietorship setup: Drafting partnership deeds and supporting registration with the Registrar of Firms, and setting up proprietorships with GST and Udyam registration.
+
+### Who should register a company or LLP?
+
+- Startups that plan to raise funding or issue shares to co-founders and employees.
+- Professionals and small teams that want limited liability with lighter compliance through an LLP.
+- Growing proprietorships and partnerships ready to move to a corporate structure.
+- Solo founders considering a One Person Company.
+- Businesses that need a registered entity to sign contracts, open current accounts or bid for tenders.
+
+### What documents are required for company registration?
+
+- PAN card of every proposed director or partner (passport for foreign nationals)
+- Aadhaar card or other identity proof
+- Residential address proof: a recent bank statement, electricity or phone bill
+- Passport-size photograph
+- Registered office proof: a recent utility bill for the premises, plus a rent agreement and owner's No Objection Certificate if the premises are rented
+- Email address and mobile number for each director or partner
+- Existing DIN or DSC, if any
+
+Documents of foreign nationals generally need to be notarised or apostilled. We share a checklist specific to your case.
+
+### How does company registration work?
+
+1. Consult: We help you choose the structure and finalise names, capital, shareholding and business objects.
+2. Document: We collect documents, obtain DSCs and reserve the name with the MCA.
+3. Process: We draft the charter documents, file SPICe+ or FiLLiP, and respond to any resubmission request.
+4. Done: You receive the Certificate of Incorporation with PAN and TAN, plus a post-incorporation compliance checklist.
+
+### Company registration: frequently asked questions
+
+### How many directors and shareholders does a private limited company need?
+
+A private limited company needs at least two directors and two members (shareholders), and can have up to 200 members. At least one director must have stayed in India for a total of 182 days or more during the financial year. The same people can be both directors and shareholders.
+
+### Is there a minimum capital requirement to register a company?
+
+No. The Companies Act, 2013 no longer prescribes a minimum paid-up capital for private limited companies. You can start with a capital that suits your business and increase it later.
+
+### Should I register a private limited company or an LLP?
+
+Both give limited liability and a separate legal identity. A private limited company is usually preferred if you plan to raise equity investment or issue employee stock options. An LLP generally has a lighter compliance load and suits professional firms and closely held businesses. We compare both for your situation.
+
+### How long does it take to register a company?
+
+It depends on how quickly documents and digital signatures are ready and on MCA processing times, which are outside our control. When documents are in order, incorporation is commonly completed within a few weeks.
+
+### What compliance is required after incorporation?
+
+Key early steps include appointing the first auditor within 30 days of incorporation and filing the commencement of business declaration (INC-20A) within 180 days. After that, a company has recurring obligations such as board meetings, statutory audit, annual filings with the MCA (AOC-4 and MGT-7 or MGT-7A), director KYC and income tax returns.
+
+### Can I use my home address as the registered office?
+
+Yes. A residential address can be used as the registered office if you provide a recent utility bill for the premises and, where you are not the owner, a No Objection Certificate from the owner.
+
+---
+
+## Statutory Audit Services
+
+URL: https://cosomtaxsolution.com/services/statutory-audit/
+
+Last updated: 2026-10-02
+
+A statutory audit is an independent examination of a company's financial statements by a Chartered Accountant appointed under the Companies Act, 2013, ending in an audit report on whether the accounts give a true and fair view. Every company in India must have its accounts audited each financial year regardless of size or profit, and an LLP needs an audit once its turnover exceeds ₹40 lakh or its contribution exceeds ₹25 lakh. Cosomtax Solution helps businesses prepare for, coordinate and complete these audits, with audit opinions issued by qualified Chartered Accountants in practice as the law requires.
+
+### What does our statutory audit service cover?
+
+- Audit planning and risk assessment: Understanding your business and its controls to plan the audit in line with the Standards on Auditing issued by ICAI.
+- Verification of books and records: Testing transactions, balances and disclosures, including bank, receivables, payables, inventory and fixed assets.
+- Internal control review: Reviewing internal financial controls and sharing practical observations to strengthen them.
+- CARO 2020 reporting: Reporting under the Companies (Auditor's Report) Order, 2020, where it applies to your company.
+- Audit report: The independent auditor's report prepared in line with SA 700 and related standards, issued by a Chartered Accountant in practice.
+- Tax audit: Tax audit and reporting in the prescribed forms where your turnover or receipts cross the limits under the Income-tax Act.
+- Audit readiness support: Help closing books, preparing schedules and reconciliations so the audit runs smoothly and on time.
+- Filing coordination: Coordinating with your team for auditor appointment filings (ADT-1) and filing financial statements (AOC-4) after adoption.
+
+### Who needs a statutory audit?
+
+- Every private and public limited company, including One Person Companies, irrespective of turnover or profit.
+- LLPs whose turnover exceeds ₹40 lakh or whose contribution exceeds ₹25 lakh in a financial year.
+- Businesses and professionals whose turnover or gross receipts cross the tax audit limits under the Income-tax Act.
+- Entities that need audited financial statements for banks, investors, tenders or government schemes.
+
+### What documents are needed for a statutory audit?
+
+- Trial balance, general ledger and books of account for the year
+- Bank statements and bank reconciliation statements
+- Sales and purchase registers, with GST returns filed during the year
+- Fixed asset register and invoices for additions
+- Inventory records and physical verification details, where applicable
+- TDS returns, challans and the income tax computation
+- Loan agreements, sanction letters and confirmations of major balances
+- Statutory registers, board and shareholder meeting minutes
+- Previous year's audited financial statements
+
+### Key due dates
+
+- First auditor appointment by the board: Within 30 days of incorporation
+- Annual General Meeting (other than the first): Within six months of the end of the financial year, generally by 30 September
+- Filing of financial statements (AOC-4): Within 30 days of the AGM
+
+Timelines are subject to extensions notified by the Ministry of Corporate Affairs.
+
+### How does the audit process work?
+
+1. Consult: We understand your business, accounting system, past audit observations and reporting deadlines.
+2. Document: We share a document request list and collect records securely, in phases if needed.
+3. Process: Fieldwork, testing and discussion of observations with management before the report is finalised.
+4. Done: Audited financial statements and the audit report, with support for the related MCA and income tax filings.
+
+### Statutory audit: frequently asked questions
+
+### Is a statutory audit mandatory for a small private limited company?
+
+Yes. Under the Companies Act, 2013, every company must have its financial statements audited each year, whatever its size, turnover or profit. Even a company with no business activity in the year needs an audit.
+
+### Who can conduct a statutory audit?
+
+Only a Chartered Accountant in practice, or a firm or LLP of Chartered Accountants, can be appointed as the statutory auditor of a company. The auditor must also satisfy the eligibility and independence requirements of the Companies Act, 2013.
+
+### When must the first auditor of a company be appointed?
+
+The board of directors must appoint the first auditor within 30 days of incorporation. If the board does not, the members must appoint the auditor within 90 days at an extraordinary general meeting.
+
+### What is the difference between a statutory audit and a tax audit?
+
+A statutory audit is required by the Companies Act, 2013 and reports on whether the financial statements give a true and fair view. A tax audit is required by the Income-tax Act when turnover or receipts cross prescribed limits, and reports specific tax-related particulars in a prescribed form. A company may need both.
+
+### What is CARO 2020 and does it apply to my company?
+
+The Companies (Auditor's Report) Order, 2020 requires auditors to report on additional matters such as fixed assets, inventory, loans and statutory dues. It does not apply to some small private companies, broadly those that are not subsidiaries or holding companies of a public company and that stay within specified limits for capital, borrowings and revenue. We confirm whether it applies to you.
+
+### When must audited financial statements be filed with the MCA?
+
+A company files its audited financial statements in form AOC-4 within 30 days of the Annual General Meeting, which is generally held within six months of the end of the financial year. These timelines are subject to extensions notified by the MCA.
+
+---
+
+## Tax Compliance & Advisory
+
+URL: https://cosomtaxsolution.com/services/tax-compliance-advisory/
+
+Last updated: 2026-10-02
+
+Tax compliance and advisory is year-round support that keeps a business up to date with its GST, income tax and TDS obligations: tracking due dates, filing periodic returns, reconciling data and responding to notices from the department. It also covers planning advice on lawful ways to structure income and transactions. It suits growing businesses, startups and professionals who want one accountable team to manage their recurring compliance.
+
+### What does our tax compliance service include?
+
+- Compliance calendar: A single calendar of GST, TDS, income tax and MCA due dates for your business, with timely reminders.
+- TDS and TCS compliance: Computing deductions, depositing tax, filing quarterly TDS returns (such as Forms 24Q and 26Q) and issuing Form 16 and 16A.
+- Advance tax: Estimating instalments during the year so you avoid interest for short payment.
+- Notice handling: Reviewing GST and income tax notices, preparing replies and supporting you through proceedings.
+- Tax planning within the law: Advice on regime choice, business structure and timing of transactions, without aggressive or artificial schemes.
+- MCA annual filings: Annual returns and financial statement filings (MGT-7 or MGT-7A and AOC-4) and director KYC.
+- Other registrations: Support with professional tax, Udyam (MSME) and similar registrations where they apply.
+- Bookkeeping support: Help keeping books organised so returns and audits are accurate and on time.
+
+### Who benefits from managed tax compliance?
+
+- Small and medium businesses without a full-time in-house tax team.
+- Startups that want compliance handled from day one while founders focus on growth.
+- Businesses with employees or vendors that need TDS deducted and reported.
+- Professionals and companies that have received a notice from the GST or income tax department.
+- Groups that want one team managing compliance across multiple entities.
+
+### What information do we need from you?
+
+- PAN, TAN and GSTIN details for each entity
+- Login access or data exports from your accounting software
+- Salary, vendor payment and rent details for TDS
+- Sales and purchase data for GST
+- Copies of any notices received, with the dates they were received
+- Previous returns and assessment orders, if any
+
+### Key due dates
+
+- TDS deposit: 7th of the following month (30 April for deductions made in March)
+- Quarterly TDS returns: 31 July, 31 October, 31 January and 31 May
+- Advance tax instalments: 15 June, 15 September, 15 December and 15 March
+
+Due dates are subject to extensions notified by CBDT and CBIC.
+
+### How does our compliance process work?
+
+1. Consult: We review your current compliance status and identify any gaps or pending filings.
+2. Document: We set up a simple monthly routine for sharing data securely.
+3. Process: We prepare, review and file returns and payments ahead of each due date.
+4. Done: You receive acknowledgements, a status summary and early alerts for anything that needs your attention.
+
+### Tax compliance and advisory: frequently asked questions
+
+### What is a compliance calendar and why do I need one?
+
+A compliance calendar lists every statutory due date that applies to your business, such as GST returns, TDS deposits and returns, advance tax and MCA filings. Missing these dates can mean late fees and interest, so a calendar with reminders helps you plan cash and avoid avoidable costs.
+
+### When is advance tax payable?
+
+Taxpayers whose tax liability for the year, after TDS, is ₹10,000 or more generally pay advance tax in instalments by 15 June, 15 September, 15 December and 15 March. Taxpayers who opt for presumptive taxation may pay the whole amount by 15 March. These dates are subject to extensions notified by CBDT.
+
+### What are the due dates for quarterly TDS returns?
+
+Quarterly TDS returns are generally due by 31 July, 31 October and 31 January for the first three quarters, and by 31 May for the last quarter, subject to extensions notified by CBDT.
+
+### I have received a tax notice. What should I do?
+
+Do not ignore it. Check that the notice is genuine on the income tax e-filing portal or the GST portal, note the response deadline, and share a copy with us along with any related records. We review the notice and help you prepare a complete and timely reply.
+
+### Do you provide tax planning advice?
+
+Yes. We advise on lawful options such as choosing the right tax regime, structuring your business and timing transactions sensibly. We do not recommend aggressive or artificial arrangements.
+
+### Can you manage compliance for more than one business entity?
+
+Yes. We can manage GST, TDS, income tax and MCA compliance for multiple entities and give you a consolidated view of upcoming due dates and filings.
+
+---
+
+## Custom Software Development
+
+URL: https://cosomtaxsolution.com/services/custom-software-development/
+
+Last updated: 2026-10-02
+
+Custom software development is designing and building web applications, mobile apps and ERP or automation tools around the way a specific business works, instead of adapting the business to off-the-shelf software. Cosomtax Solution's technology division builds this software for small and growing businesses that have outgrown spreadsheets or generic tools. Because the same firm works in accounting and taxation, we understand finance, billing and compliance workflows that generic agencies often miss.
+
+### What software do we build?
+
+- Web applications: Scalable, secure and fast SaaS products, customer portals and corporate websites.
+- Mobile apps: Native-like experiences for iOS and Android so you can reach customers anywhere.
+- ERP and automation: Custom internal tools for inventory, billing, approvals and reporting that digitise operations and streamline workflows.
+- Discovery and design: Requirement workshops, user flows and interface design before any code is written.
+- Integrations: Connecting your software with payment gateways, accounting tools and other third-party services where they offer supported interfaces.
+- Testing and deployment: Quality assurance, cloud deployment and careful release management.
+- Maintenance and support: Post-launch support, updates and improvements as your business grows.
+
+### Who is custom software right for?
+
+- Businesses running key operations on spreadsheets, paper or disconnected tools.
+- Traditional businesses that want to go digital without losing the way they already work.
+- Startups building a web or mobile product and looking for a dependable technical partner.
+- Finance-heavy businesses that need billing, inventory or reporting tools that respect GST and accounting rules.
+
+### What do we need to get started?
+
+- A short overview of the business process you want to digitise
+- Examples of current documents, spreadsheets or reports
+- A list of users and roles who will use the software
+- Brand assets such as logo and colours, if available
+- Access details for any existing systems that must be integrated
+
+Do not worry if you do not have a detailed specification. Defining it with you is part of our discovery phase.
+
+### How does a software project work with us?
+
+1. Consult: We analyse your business needs and agree on goals, scope and a phased plan.
+2. Document: We document requirements, user flows and designs and share them for your approval.
+3. Process: Our engineers build in short iterations with regular demos so you see progress early.
+4. Done: We deploy the software, train your team and provide ongoing support.
+
+### Custom software development: frequently asked questions
+
+### What kind of software does Cosomtax build?
+
+We build web applications and portals, mobile apps for iOS and Android, and ERP or automation tools for areas such as inventory, billing, approvals and reporting. Most projects are built for small and medium businesses that want software shaped around their own processes.
+
+### How long does a custom software project take?
+
+It depends on scope. We usually start with a focused first version that covers the most important workflows, then add features in phases. We share a timeline for your project after the discovery phase.
+
+### Who owns the source code?
+
+Ownership of the source code and other intellectual property is agreed in writing before work begins, so both sides are clear from the start.
+
+### Can the software work with my accounting system?
+
+In many cases, yes. Where your accounting or billing software offers supported import, export or API options, we can design the integration around them. We confirm feasibility during discovery.
+
+### Do you provide support after launch?
+
+Yes. We offer post-launch support and maintenance, including fixes, updates and improvements, on terms agreed with you.
+
+### How do you keep business data secure?
+
+We follow sound security practices such as role-based access, encrypted connections, regular backups and limited access to production data. Specific security measures are agreed for each project based on its needs.
+
+---
+
+## General FAQs
+
+### What services does Cosomtax Solution offer?
+
+Cosomtax Solution Private Limited offers GST registration and return filing, income tax return filing, company and LLP registration, statutory audit support, year-round tax compliance and advisory, and custom software development including web apps, mobile apps and ERP tools.
+
+### Where is Cosomtax Solution located?
+
+Our office is at Plot No. 12, Lakshmi Nagar 1st Street, Guduvanchery, Chennai, Tamil Nadu 603202. You can call us on +91 78458 24560 or email cosomtaxsolution@gmail.com.
+
+### Do you work with clients outside Chennai?
+
+Yes. Most of our work runs on a paperless process, so we serve clients across Tamil Nadu and other parts of India through secure document sharing, calls and video meetings.
+
+### How do I get started with Cosomtax?
+
+Send us a message through the contact form, call or WhatsApp us, or email us. We start with a free initial consultation to understand your needs, then share the documents required and the next steps.
+
+### Are my financial documents kept confidential?
+
+Yes. We treat client information as confidential, use secure channels for sharing documents, and share information only with the authorities or parties needed to complete your work.
+
+### Can one firm handle both my compliance and my software needs?
+
+Yes. Cosomtax has a compliance team and a dedicated technology division. Many clients use us for GST, income tax or audit support and also for software such as billing, inventory or customer portals.
+
+---
+
+## E-Book Resource Centre (24 official publications)
+
+### GST — Official NACIN, CBIC & ICAI Publications
+
+- Beginner's Guide to GST (NACIN · 2024, Beginner): An official NACIN publication providing a clear, structured introduction to the Goods & Services Tax framework — ideal for businesses and first-time filers. https://www.nacin.gov.in/ZCLucknow/Images/Documents/E_Books/01_Beginners-guide-to-GST-15022024.pdf
+- ABCD of GST — Second Edition (NACIN · 2nd Ed., Beginner): A comprehensive NACIN handbook covering the alphabet of GST — from registration and returns to ITC, e-invoicing, and annual returns in simple language. https://nacin.gov.in/zcbhopal/Images/Documents/e-Books/ABCD%20of%20GST%20Second%20Addition.pdf
+- Handbook for GST Officers — 2nd Edition (June 2024) (NACIN · June 2024, Advanced): An authoritative reference handbook for GST administration covering all key provisions, procedures, and practical guidance updated as of June 2024. https://www.nacin.gov.in/ZCVisakhapatnam/Images/Documents/EBooks/Handbook%20for%20GST%20Officers%20-%20Second%20Edition%20-%20June,%202024%20-%20NACIN%20Vizag.pdf
+- FAQ on GST — Second Edition (CBIC · Official, Intermediate): Official CBIC publication answering the most frequently asked questions on GST — registration, returns, ITC, refunds, e-way bill, and more. https://cbic-gst.gov.in/pdf/new-faq-on-gst-second-edition.pdf
+- 10 Point GST Series (ICAI IDTC, Intermediate): ICAI's concise point-by-point GST series covering key concepts, compliance obligations, and practical tips for chartered accountants and business owners. https://idtc.icai.org/gst-series.html
+- GST Acts, Rules and Rates — Bare Law (ICAI IDTC · 2024, Advanced): The complete text of CGST, IGST, UTGST, and Compensation Cess Acts with all rules and applicable rates — an essential legal reference updated to 2024. https://idtc.icai.org/gst.html
+
+### Income Tax — Official Publications from incometaxindia.gov.in
+
+- Tax Awareness E-Books — Official Collection (IT Dept · Official, All Levels): The Income Tax Department's official e-book library covering all major taxpayer topics — ITR filing, TDS, deductions, refunds, and more. https://www.incometaxindia.gov.in/e-books
+- e-Filing of Income Tax Return — Step-by-Step Guide (IT Dept · Official, Beginner): Official booklet from the Income Tax Department explaining the complete process of filing your income tax return electronically through the IT portal. https://incometaxindia.gov.in/booklets%20%20pamphlets/e-pdf___e-filing.pdf
+- Tax Deduction at Source (TDS) — Taxpayer Guide (IT Dept · Official, Intermediate): Official Income Tax Department guide covering TDS on salaries, professional payments, rent, and interest — with practical examples and compliance tips. https://incometaxindia.gov.in/booklets%20%20pamphlets/tax-deduction-at-source.pdf
+- Understanding Form 26AS — Taxpayer Guide (IT Dept · Official, Beginner): Official guide explaining how to read, download, and use Form 26AS — the annual tax statement consolidating TDS, TCS, advance tax, and refund data. https://incometaxindia.gov.in/Booklets%20%20Pamphlets/Form-26-AS_English.pdf
+- Taxpayer Information Booklets — Full Library (IT Dept · Official, All Levels): The complete library of Income Tax Department booklets and pamphlets covering PAN, returns, deductions, appeals, and more in English and regional languages. https://incometaxindia.gov.in/Pages/tax-payers-information/booklets.aspx
+- Income Tax Forms & Downloads Portal (IT Dept · AY 2024-25, All Levels): Official portal to access all ITR forms, utility software, offline tools, and related instructions for AY 2024-25 for individuals, companies, and trusts. https://www.incometax.gov.in/iec/foportal/downloads
+
+### Regulatory & Budget Updates — Official Government Sources 2024-25
+
+- Union Budget 2024-25 — Key Highlights (PIB) (PIB · Budget 2024, All Levels): Press Information Bureau's official summary of Union Budget 2024-25 tax proposals — direct tax changes, new slabs, deductions, and indirect tax revisions. https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2035609
+- 55th GST Council Meeting — Press Release (Dec 2024) (CBIC · Dec 2024, All Levels): Official CBIC press release summarising key decisions of the 55th GST Council meeting including rate rationalisations, exemptions, and compliance changes. https://cbic-gst.gov.in/pdf/Press-Release%20-55-GST-Council.pdf
+- Invest India — Union Budget 2024-25 Analysis (Invest India · 2024, Intermediate): Comprehensive sectoral analysis of Union Budget 2024-25 by Invest India covering manufacturing, infrastructure, taxation, MSME, and investment incentives. https://www.investindia.gov.in/blogs/indias-union-budget-2024-25-key-highlights
+- India Budget Official Portal — 2024-25 (MoF · Official, All Levels): The official India Budget portal with full Budget documents, speech, finance bill, economic survey, and all annexures for Union Budget 2024-25. https://www.indiabudget.gov.in/
+- GST Council — FAQ on GST (GST Council · Official, Beginner): The official GST Council FAQ page answering common questions on GST rates, exemptions, filing obligations, and the composition scheme — regularly updated. https://gstcouncil.gov.in/faq
+- GST Help Modules — Official Portal (GSTN · Official, Beginner): Step-by-step help modules on the official GST portal covering registration, returns, payments, refunds, e-way bill, and ITC reconciliation with screenshots. https://www.gst.gov.in/help/helpmodules/
+
+### Standards on Auditing (SA) — Official ICAI AASB Publications
+
+- SA 700 (Revised) — Forming an Opinion & Reporting on Financial Statements (ICAI AASB · Official, Professional): ICAI Standard on Auditing 700 — complete text on how the auditor forms an opinion and structures the Independent Auditor's Report including key audit matters. https://kb.icai.org/pdfs/PDFFile5b3b47cc680bc3.58124333.pdf
+- SA 315 — Identifying & Assessing the Risk of Material Misstatement (ICAI AASB · Official, Advanced): ICAI Standard on Auditing 315 covering risk assessment procedures, understanding the entity and its environment, and evaluation of internal controls. https://kb.icai.org/pdfs/PDFFile5b3b2b99259424.34387707.pdf
+- SA 230 — Audit Documentation (ICAI AASB · Official, Intermediate): ICAI Standard on Auditing 230 covering requirements for audit documentation — working papers, assembly of audit files, and ownership and confidentiality. http://kb.icai.org/pdfs/PDFFile5b3b4ec0607a15.03386623.pdf
+- SA 705 (Revised) — Modifications to the Opinion in the Independent Auditor's Report (ICAI AASB · Official, Professional): ICAI Standard on Auditing 705 on qualified opinions, adverse opinions, and disclaimers of opinion — with practical application guidance and illustrative reports. http://kb.icai.org/pdfs/PDFFile5b3b49f185fbf5.16066109.pdf
+- SA 501 — Audit Evidence: Specific Considerations for Selected Items (ICAI AASB · Official, Advanced): ICAI Standard on Auditing 501 covering specific audit evidence considerations for inventory, litigation, and segment information — essential for statutory auditors. https://kb.icai.org/pdfs/PDFFile5b3b56931ba5b3.25548018.pdf
+- SA 570 (Revised) — Going Concern (ICAI AASB · Official, Advanced): ICAI Standard on Auditing 570 on the auditor's obligations regarding going concern — events or conditions, management assessment, audit procedures, and reporting. http://kb.icai.org/pdfs/PDFFile5b3b56f75d65b6.04883715.pdf

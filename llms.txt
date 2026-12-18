@@ -1,0 +1,45 @@
+# Cosomtax Solution Private Limited
+
+> Cosomtax Solution Private Limited is a Chennai firm offering GST registration and filing, income tax returns, company registration, statutory audit support, tax compliance advisory and custom software development. Based in Guduvanchery, Chennai, Tamil Nadu, India.
+
+Cosomtax Solution combines a compliance practice (GST, income tax, TDS, company and LLP incorporation, statutory audit support) with an in-house technology division that builds web apps, mobile apps and ERP tools. Content on this site is general information, not professional advice; statutory due dates are subject to extensions notified by CBDT, CBIC and MCA. Key figures stated by the firm: 500+ clients served, 10+ years experience, 25+ services offered, 12+ cities covered.
+
+## Services
+
+- [GST Registration & Return Filing](https://cosomtaxsolution.com/services/gst-registration-filing/): GST registration and filing means obtaining a GSTIN under the Central Goods and Services Tax Act, 2017 and then filing the periodic returns the law requires, such as GSTR-1 and GSTR-3B, on the GST portal.
+- [Income Tax Return (ITR) Filing](https://cosomtaxsolution.com/services/income-tax-return-filing/): Income tax return (ITR) filing is the annual report of your income, deductions and taxes paid that you submit to the Income Tax Department through its e-filing portal.
+- [Company & Business Registration](https://cosomtaxsolution.com/services/company-registration/): Company registration is the legal incorporation of a business with the Ministry of Corporate Affairs: a Private Limited Company under the Companies Act, 2013 through the SPICe+ form, or a Limited Liability Partnership under the LLP Act, 2008 through the FiLLiP form.
+- [Statutory Audit Services](https://cosomtaxsolution.com/services/statutory-audit/): A statutory audit is an independent examination of a company's financial statements by a Chartered Accountant appointed under the Companies Act, 2013, ending in an audit report on whether the accounts give a true and fair view.
+- [Tax Compliance & Advisory](https://cosomtaxsolution.com/services/tax-compliance-advisory/): Tax compliance and advisory is year-round support that keeps a business up to date with its GST, income tax and TDS obligations: tracking due dates, filing periodic returns, reconciling data and responding to notices from the department.
+- [Custom Software Development](https://cosomtaxsolution.com/services/custom-software-development/): Custom software development is designing and building web applications, mobile apps and ERP or automation tools around the way a specific business works, instead of adapting the business to off-the-shelf software.
+
+## Pages
+
+- [Home](https://cosomtaxsolution.com/): Overview of Cosomtax Solution: services, software division, process, client stories and FAQs.
+- [Services](https://cosomtaxsolution.com/services/): All tax, audit, company registration and software services in one place.
+- [GST Registration & Return Filing](https://cosomtaxsolution.com/services/gst-registration-filing/): GST registration, GSTR-1 and GSTR-3B filing, ITC reconciliation and annual returns for Chennai businesses, handled end to end by Cosomtax Solution's team.
+- [Income Tax Return (ITR) Filing](https://cosomtaxsolution.com/services/income-tax-return-filing/): ITR filing for salaried people, professionals, businesses and companies in Chennai: right form, AIS checks, regime choice and e-verification by Cosomtax.
+- [Company & Business Registration](https://cosomtaxsolution.com/services/company-registration/): Register a Private Limited Company, LLP, partnership or proprietorship in Chennai. SPICe+ and FiLLiP filings, DSC, PAN, TAN and post-incorporation compliance.
+- [Statutory Audit Services](https://cosomtaxsolution.com/services/statutory-audit/): Statutory audit support for companies and LLPs in Chennai: audit readiness, Standards on Auditing, CARO 2020 reporting, tax audit and timely MCA filings.
+- [Tax Compliance & Advisory](https://cosomtaxsolution.com/services/tax-compliance-advisory/): Year-round tax compliance for Chennai businesses: compliance calendar, TDS returns, advance tax, GST and income tax notices, and lawful tax planning advice.
+- [Custom Software Development](https://cosomtaxsolution.com/services/custom-software-development/): Custom web apps, mobile apps and ERP automation from Cosomtax's Chennai technology division, built by a team that understands accounting, GST and compliance.
+- [About](https://cosomtaxsolution.com/about/): Company story, team expertise, values and office location.
+- [E-Book Resource Centre](https://cosomtaxsolution.com/resources/): 24 free official e-books on GST, income tax, budget updates and ICAI Standards on Auditing.
+- [FAQ](https://cosomtaxsolution.com/faq/): Consolidated answers on GST, income tax, company registration, audit, compliance and software.
+- [Contact](https://cosomtaxsolution.com/contact/): Phone, email, WhatsApp, office address and enquiry form.
+
+## Contact
+
+- Legal name: Cosomtax Solution Private Limited
+- Address: Plot No. 12, Lakshmi Nagar 1st Street, Guduvanchery, Chennai, Tamil Nadu 603202, India
+- Phone / WhatsApp: +91 78458 24560
+- Email: cosomtaxsolution@gmail.com
+- Website: https://cosomtaxsolution.com
+- Areas served: Chennai, Tamil Nadu, India
+
+## Optional
+
+- [Full text of services and FAQs](https://cosomtaxsolution.com/llms-full.txt): Plain-text version of every service page and FAQ.
+- [Sitemap](https://cosomtaxsolution.com/sitemap.xml): All indexable URLs.
+- [Privacy Policy](https://cosomtaxsolution.com/privacy-policy/): How enquiry data is handled.
+- [Terms of Service](https://cosomtaxsolution.com/terms-of-service/): Website terms.
